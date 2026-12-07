@@ -16,7 +16,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="170"><h3>5</h3><sub>engineers led at savv.pro</sub></td>
+    <td align="center" width="170"><h3>8</h3><sub>engineers led at savv.pro</sub></td>
     <td align="center" width="170"><h3>99.9%</h3><sub>uptime on high-traffic infra</sub></td>
     <td align="center" width="170"><h3>3+ yrs</h3><sub>production backend &amp; DevOps</sub></td>
     <td align="center" width="170"><h3>B.Sc. CS</h3><sub>COMSATS Islamabad</sub></td>
