@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=818CF8&center=true&vCenter=true&width=640&lines=I+design+and+ship+production+AI+systems.;Multi-agent+workflows+%C2%B7+persistent+memory+%C2%B7+evals;FastAPI+%C2%B7+Node.js+%C2%B7+Kubernetes+%C2%B7+AWS+%C2%B7+GCP" alt="I design and ship production AI systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=818CF8&center=true&vCenter=true&width=680&lines=I+design+and+ship+production+AI+systems.;Voice+agents+%C2%B7+agentic+apps+%C2%B7+RAG+%C2%B7+evals;FastAPI+%C2%B7+LiveKit+%C2%B7+LangGraph+%C2%B7+Flutter+%C2%B7+Next.js" alt="I design and ship production AI systems" />
 </p>
 
 <p align="center">
@@ -16,65 +16,49 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="170"><h3>8</h3><sub>engineers led at savv.pro</sub></td>
-    <td align="center" width="170"><h3>99.9%</h3><sub>uptime on high-traffic infra</sub></td>
-    <td align="center" width="170"><h3>3+ yrs</h3><sub>production backend &amp; DevOps</sub></td>
-    <td align="center" width="170"><h3>B.Sc. CS</h3><sub>COMSATS Islamabad</sub></td>
+    <td align="center" width="160"><h3>5+ yrs</h3><sub>shipping software</sub></td>
+    <td align="center" width="160"><h3>190+</h3><sub>repos I've committed to</sub></td>
+    <td align="center" width="160"><h3>3,400+</h3><sub>commits across 4 orgs</sub></td>
+    <td align="center" width="160"><h3>1,100+</h3><sub>changes shipped live in 2026</sub></td>
   </tr>
 </table>
 
 ## About
 
-I'm an engineer first and a founder second. I run **[savv.pro](https://savv.pro)** from Islamabad, where I lead a team of five building agentic SaaS and custom enterprise AI, and I still write a lot of the code.
+I'm an engineer first and a founder second. I run **[savv.pro](https://savv.pro)** from Islamabad and still write a lot of the code, mostly backend, AI and mobile.
 
-Before that I spent two and a half years at **Maida.co** as Backend & DevOps Lead. I ran AI image-processing workloads on Kubernetes and kept high-traffic systems at 99.9% uptime.
+Before that I was a **Backend & DevOps Lead**, building APIs and AI services for consumer mobile apps, running them on Kubernetes and keeping high-traffic systems at 99.9% uptime.
 
 > 🔒 Nearly all of my work is client and company code in private repos, so the green squares tell more of the story than the public repos do.
 
-## What I build
+## What I've worked on
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🤖 Agentic AI systems</b><br/>
-      <sub>Multi-agent workflows with LangChain, CrewAI and AutoGen, long-term memory through Mem0, and strict JSON outputs that plug cleanly into a product.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>🔎 RAG &amp; vector search</b><br/>
-      <sub>Retrieval pipelines over Qdrant, Pinecone and Neo4j that ground answers in your own data.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>⚙️ Backend architecture</b><br/>
-      <sub>FastAPI and Node.js services, event-driven microservices, WebSockets and gRPC, built to scale horizontally.</sub>
-    </td>
-    <td valign="top">
-      <b>☁️ DevOps &amp; cloud</b><br/>
-      <sub>Docker and Kubernetes on AWS and GCP, hardened Ubuntu servers, CI/CD and Prometheus monitoring.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>🧪 LLM fine-tuning</b><br/>
-      <sub>Fine-tuned models and optimized inference for domain tasks where prompting alone falls short.</sub>
-    </td>
-    <td valign="top">
-      <b>📊 AI observability</b><br/>
-      <sub>Real-time dashboards for agent performance, cost and token usage in production.</sub>
-    </td>
-  </tr>
-</table>
-
-## Selected work
-
-| Project | What I built | Stack |
+| Area | Kind of work | Technologies |
 |---|---|---|
-| **Image Processing API Suite** | Face-swap and document-analysis models served as containerized GPU APIs, autoscaled on Kubernetes for spiky real traffic | FastAPI · Python · Docker · Kubernetes |
-| **AgriSoil & AgriMobile** | Web and mobile platforms for live soil-sensor readings and remote control of field IoT devices over MQTT and WebSockets | Next.js · React Native · Node.js · Firebase · MQTT |
-| **PlugSpace** | AI recommendation engine giving real-time personalized product suggestions on an event-driven backend | LangChain · Python · Next.js · Node.js · MongoDB |
+| **🎙️ Voice AI agents** | Real-time voice assistants for web and phone calls, SIP telephony and call transfer, local and cloud STT → LLM → TTS pipelines | LiveKit · Twilio · Vapi · OpenAI Realtime · Gemini Live · Deepgram · ElevenLabs · Cartesia · Whisper |
+| **🤖 Agentic AI & LLM apps** | AI assistants with long-term memory and tools, multi-step agent workflows, desktop and browser automation, multi-model routing | LangGraph · LangChain · MCP · Mem0 · OpenAI · Claude · Gemini · Ollama · OpenRouter |
+| **🔎 RAG & document AI** | Retrieval over business documents, OCR and document analysis, PDF and DOCX processing, evals and tracing | LangSmith · Qdrant · FastEmbed · Hugging Face · pypdf · pdf-lib · Mammoth |
+| **🖼️ Computer vision** | Background removal and replacement, face swap, face enhancement, object removal, auto-masking, eye-color change, image moderation | PyTorch · ONNX Runtime · OpenCV · MediaPipe · rembg · Pillow · sharp |
+| **🧪 Machine learning research** | Medical image classification and fMRI quality-check metrics | scikit-learn · TensorFlow · NumPy · pandas |
+| **⚙️ Backend & APIs** | REST and real-time APIs, background workers and schedulers, auth, payments and subscriptions, email, multi-tenant SaaS | FastAPI · Pydantic · Node.js · Express · Mongoose · WebSockets · Socket.IO · SSE · APScheduler · node-cron · JWT · OAuth · Stripe · Nodemailer |
+| **🗄️ Data** | Document, relational, cache and queue stores | MongoDB · PostgreSQL · MySQL · SQLite · Redis (streams, pub/sub) · Firebase |
+| **📱 Android (native)** | Photo and video editing, file and media tools, GPS, anti-theft, translation and utility apps | Kotlin · Java · Jetpack Compose · Coroutines · Room · Retrofit · Koin · Hilt · CameraX · ML Kit · Media3/ExoPlayer · OpenGL |
+| **📲 Cross-platform mobile** | Consumer and business apps for Android and iOS, AI photo editing, voice-call screens | Flutter · Dart · Riverpod · Bloc · Provider · Dio · React Native · Expo |
+| **💰 App monetization** | In-app subscriptions, ads, crash reporting and push | Google Play Billing · App Store subscriptions · AdMob · Firebase Crashlytics · OneSignal |
+| **🖥️ Web & desktop** | Dashboards, admin panels, back offices, landing pages, Shopify storefronts, cross-platform desktop apps | Next.js · React · Vue · Astro · TypeScript · Vite · Tailwind · shadcn/Radix · MUI · Bootstrap · Sass · TanStack Query · Zustand · Redux · Zod · tRPC · Framer Motion · Recharts · Shopify Liquid · Electron |
+| **🕷️ Scraping & automation** | Web scrapers, headless browser bots, media downloaders and Discord bots | Playwright · Puppeteer · Selenium · BeautifulSoup · Cheerio · FFmpeg · Discord API |
+| **📡 IoT** | Live sensor dashboards and remote device control | MQTT · WebSockets · Node.js |
+| **☁️ DevOps & cloud** | Containerized deploys, CI/CD, reverse proxies, monitoring, object storage | Docker · Docker Compose · Kubernetes · GitHub Actions · AWS (S3, EC2) · GCP · Cloudflare R2 · Vercel · Netlify · Nginx · Caddy · Gunicorn · PM2 · Prometheus · Sentry |
+| **✅ Quality** | Automated test suites, linting and type checks | Pytest · Jest · Vitest · Ruff · mypy · ESLint |
+| **🎮 Game & hardware mods** | Game-server scripts and RGB device plugins | Lua (FiveM) · SignalRGB |
 
-<sub>Code is private. Happy to walk through architecture on a call: <a href="mailto:fasih@savv.pro">fasih@savv.pro</a></sub>
+## Timeline
+
+| Years | Focus |
+|---|---|
+| **2025 – today** | Founder at savv.pro: voice AI agents, agentic SaaS and custom AI products |
+| **2023 – 2025** | Backend & DevOps Lead: AI image APIs, app backends and consumer mobile apps |
+| **2019 – 2022** | Web apps in React, Python automation and data scripts, Lua game-server scripts |
 
 ## Open source
 
@@ -87,23 +71,39 @@ Before that I spent two and a half years at **Maida.co** as Backend & DevOps Lea
 
 ## Stack
 
-**AI & LLM Ops**<br/>
+**AI, voice & ML**<br/>
+<img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=white" />
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" />
+<img src="https://img.shields.io/badge/Deepgram-13EF93?style=flat-square" />
+<img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
 <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" />
-<img src="https://img.shields.io/badge/AutoGen-0078D4?style=flat-square" />
-<img src="https://img.shields.io/badge/Mem0-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" />
+<img src="https://img.shields.io/badge/Mem0-111827?style=flat-square" />
 
 **Backend, data & infrastructure**<br/>
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,ts,redis,postgres,mongodb,supabase,firebase&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,nginx,prometheus,githubactions,linux,ubuntu&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,ts,js,mongodb,postgres,mysql,sqlite,redis,firebase&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,aws,gcp,cloudflare,vercel,netlify,nginx,prometheus,linux,ubuntu&theme=dark" />
 
-**Frontend & mobile**<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter&theme=dark" />
+**Frontend, mobile & desktop**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,vue,astro,vite,tailwind,sass,redux,electron&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio,lua&theme=dark" />
+
+**Testing & automation**<br/>
+<img src="https://skillicons.dev/icons?i=pytest,jest,vitest,selenium,discord&theme=dark" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white" />
 
 ## Activity
 
@@ -115,5 +115,5 @@ Before that I spent two and a half years at **Maida.co** as Backend & DevOps Lea
 </p>
 
 <p align="center">
-  <sub>Building something that needs to think? <a href="mailto:fasih@savv.pro">Let's talk.</a></sub>
+  <sub>Building something that needs to think, or talk? <a href="mailto:fasih@savv.pro">Let's talk.</a></sub>
 </p>
